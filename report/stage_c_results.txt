@@ -1,0 +1,114 @@
+Stage C Results (sample) - 2026-01-08 21:28:50.230387
+Lake file     : C:\Users\ahmadmar\Desktop\bigDataProject\out\lake_sample\my_sample.ducklake
+Lake files dir: C:\Users\ahmadmar\Desktop\bigDataProject\out\lake_sample\my_sample.ducklake.files
+
+--- STAGE C SQL CHECKS (LAKE_MODE=sample) ---
+Lake file     : C:\Users\ahmadmar\Desktop\bigDataProject\out\lake_sample\my_sample.ducklake
+Lake files dir: C:\Users\ahmadmar\Desktop\bigDataProject\out\lake_sample\my_sample.ducklake.files
+
+Tables in lake:
+ - accidents_sample
+ - vehicles_enriched_sample
+
+Row counts:
+ accidents_sample: 65000
+ vehicles_enriched_sample: 67311
+
+--- SHOW 10 ROWS FROM EACH TABLE ---
+
+### accidents_sample (LIMIT 10)
+('200543W087045', 'A', '322', 'NA', 'NA', 'Slight', 'None', '2005-04-18', 'Monday', '1', 'Data missing or out of range', 'Private drive or entrance', '51.388615', 'Daylight', 'Bracknell Forest', 'Bracknell Forest', '488510', '166280', '-0.729365', 'E01016181', '1', '2', '0', '0', 'Thames Valley', 'Wet or damp', 'Dual carriageway', 'None', '60', '11:55', 'Rural', 'Raining no high winds', '2005', 'No', datetime.date(2005, 4, 18), 1)
+('2005470503062', 'A', '23', 'NA', '0', 'Fatal', 'None', '2005-04-24', 'Sunday', '1', 'Not at junction or within 20 metres', 'Not at junction or within 20 metres', '50.990456', 'Darkness - lights lit', 'Mid Sussex', 'West Sussex', '526530', '122780', '-0.198514', 'E01031698', '3', '1', '0', '0', 'Sussex', 'Wet or damp', 'Dual carriageway', 'None', '70', '23:34', 'Rural', 'Raining no high winds', '2005', 'No', datetime.date(2005, 4, 24), 11)
+('2005470502998', 'A', '270', 'Unclassified', '0', 'Slight', 'None', '2005-04-22', 'Friday', '1', 'Give way or uncontrolled', 'Other junction', '50.839069', 'Daylight', 'Adur', 'West Sussex', '525000', '105900', '-0.226083', 'E01031349', '1', '3', '0', '0', 'Sussex', 'Dry', 'Dual carriageway', 'None', '40', '08:20', 'Urban', 'Fine no high winds', '2005', 'No', datetime.date(2005, 4, 22), 15)
+('2005960500974', 'B', '810', 'Unclassified', '0', 'Serious', 'None', '2005-04-29', 'Friday', '1', 'Give way or uncontrolled', 'T or staggered junction', '55.986603', 'Daylight', 'Falkirk', 'Falkirk', '293210', '678390', '-3.713317', None, '1', '2', '0', '0', 'Central', 'Dry', 'Single carriageway', 'None', '30', '17:00', 'Urban', 'Fine no high winds', '2005', 'Yes', datetime.date(2005, 4, 29), 100)
+('200597CB01304', 'Unclassified', '0', 'Unclassified', '0', 'Slight', 'None', '2005-04-19', 'Tuesday', '2', 'Give way or uncontrolled', 'Roundabout', '55.875884', 'Daylight', 'Glasgow City', 'Glasgow City', '259670', '667020', '-4.244611', None, '1', '2', '0', '0', 'Strathclyde', 'Dry', 'Roundabout', 'None', '30', '13:50', 'Urban', 'Fine no high winds', '2005', 'Yes', datetime.date(2005, 4, 19), 108)
+('2005230590531', 'A', '429', 'A', '429', 'Slight', 'None', '2005-04-18', 'Monday', '1', 'Give way or uncontrolled', 'Roundabout', '52.140788', 'Daylight', 'Stratford-upon-Avon', 'Warwickshire', '426450', '249240', '-1.614933', 'E01031196', '1', '1', '0', '0', 'Warwickshire', 'Wet or damp', 'Single carriageway', 'Oil or diesel', '60', '09:15', 'Rural', 'Fine no high winds', '2005', 'No', datetime.date(2005, 4, 18), 119)
+('200563DP12905', 'Unclassified', '0', 'NA', '0', 'Slight', 'None', '2005-04-01', 'Friday', '1', 'Data missing or out of range', 'Not at junction or within 20 metres', '51.774099', 'Daylight', 'Powys', 'Powys', '277480', '209880', '-3.777235', 'W01000437', '1', '3', '0', '0', 'Dyfed-Powys', 'Dry', 'Single carriageway', 'None', '40', '17:27', 'Urban', 'Fine no high winds', '2005', 'No', datetime.date(2005, 4, 1), 127)
+('200520E078703', 'A', '441', 'Unclassified', '0', 'Slight', 'None', '2005-04-25', 'Monday', '1', 'Give way or uncontrolled', 'T or staggered junction', '52.435645', 'Darkness - lights lit', 'Birmingham', 'Birmingham', '405690', '281970', '-1.91774', 'E01009296', '1', '3', '0', '1', 'West Midlands', 'Wet or damp', 'Single carriageway', 'None', '30', '22:00', 'Urban', 'Other', '2005', 'No', datetime.date(2005, 4, 25), 188)
+('2005530181743', 'A', '433', 'NA', '0', 'Slight', 'None', '2005-04-16', 'Saturday', '1', 'Not at junction or within 20 metres', 'Not at junction or within 20 metres', '51.648354', 'Darkness - no lighting', 'Cotswold', 'Gloucestershire', '390360', '194410', '-2.140744', 'E01022206', '6', '3', '0', '0', 'Gloucestershire', 'Dry', 'Single carriageway', 'None', '60', '23:10', 'Rural', 'Fine no high winds', '2005', 'No', datetime.date(2005, 4, 16), 215)
+('200505CH00394', 'Unclassified', '0', 'Unclassified', '0', 'Slight', 'None', '2005-04-29', 'Friday', '1', 'Give way or uncontrolled', 'Roundabout', '53.374635', 'Daylight', 'Knowsley', 'Knowsley', '343350', '386760', '-2.852992', 'E01006433', '1', '1', '0', '0', 'Merseyside', 'Dry', 'Roundabout', 'None', '30', '17:25', 'Urban', 'Fine no high winds', '2005', 'No', datetime.date(2005, 4, 29), 216)
+
+### vehicles_enriched_sample (LIMIT 10)
+('200663BC04306', '36 - 45', '4', 'Urban area', 'NA', '1598', 'None', 'None', 'Other/Not known (2005-10)', 'Not at or within 20 metres of junction', 'VAUXHALL', 'ASTRA 16V COMFORT', 'Petrol', 'Female', 'Skidded and overturned', 'No tow/articulation', 'Offside', '0', 'Going ahead other', '1', 'Car', 'No', 'Did not impact', '2006', datetime.date(2006, 2, 19))
+('200663CP02606', '16 - 20', '1', 'Small town', 'NA', '49', 'None', 'None', 'Other/Not known (2005-10)', 'Mid Junction - on roundabout or on main road', 'YAMAHA', 'JOG R', 'Petrol', 'Male', 'Skidded', 'No tow/articulation', 'Did not leave carriageway', '0', 'Going ahead other', '2', 'Motorcycle 50cc and under', 'No', 'Did not impact', '2006', datetime.date(2006, 2, 1))
+('200663DP09306', '46 - 55', '1', 'Urban area', 'NA', '10518', 'None', 'None', 'Journey as part of work', 'Not at or within 20 metres of junction', 'MAN', None, 'Heavy oil', 'Male', 'None', 'Articulated vehicle', 'Did not leave carriageway', '0', 'Going ahead left-hand bend', '3', 'Goods 7.5 tonnes mgw and over', 'No', 'Did not impact', '2006', datetime.date(2006, 2, 22))
+('200663DP09506', '36 - 45', '3', 'Rural', 'NA', '2188', 'None', 'None', 'Other/Not known (2005-10)', 'Approaching junction or waiting/parked at junction approach', 'RENAULT', 'LAGUNA PRIVILEGE DCI', 'Heavy oil', 'Female', 'None', 'No tow/articulation', 'Did not leave carriageway', '0', 'Slowing or stopping', '1', 'Car', 'No', 'Front', '2006', datetime.date(2006, 2, 15))
+('200663DP09506', '56 - 65', 'NA', 'Urban area', '3', 'NA', 'None', 'None', 'Other/Not known (2005-10)', 'Approaching junction or waiting/parked at junction approach', 'RENAULT', 'MASTER LM35 DCI 120 LWB', 'NA', 'Male', 'None', 'No tow/articulation', 'Offside', '0', 'Overtaking moving vehicle - offside', '2', 'Car', 'No', 'Front', '2006', datetime.date(2006, 2, 15))
+('200691NK00928', '36 - 45', 'NA', 'Small town', 'NA', '1598', 'None', 'None', 'Taking pupil to/from school', 'Cleared junction or waiting/parked at junction exit', 'VAUXHALL', 'ZAFIRA EXPRESSION', 'Petrol', 'Female', 'None', 'No tow/articulation', 'Did not leave carriageway', '3', 'Going ahead other', '1', 'Car', 'No', 'Nearside', '2006', datetime.date(2006, 2, 21))
+('200691NN05111', '46 - 55', '6', 'Data missing or out of range', 'NA', '1588', 'None', 'None', 'Other/Not known (2005-10)', 'Not at or within 20 metres of junction', 'VOLVO', 'V40 S', 'Petrol', 'Female', 'None', 'No tow/articulation', 'Nearside', '0', 'Going ahead right-hand bend', '1', 'Car', 'No', 'Front', '2006', datetime.date(2006, 2, 11))
+('2006920600754', '36 - 45', '6', 'Urban area', 'NA', '9600', 'None', 'None', 'Journey as part of work', 'Not at or within 20 metres of junction', 'VOLVO', None, 'Heavy oil', 'Male', 'None', 'No tow/articulation', 'Did not leave carriageway', '2', 'Moving off', '1', 'Bus or coach (17 or more pass seats)', 'No', 'Front', '2006', datetime.date(2006, 2, 26))
+('2006930001100', '46 - 55', '5', 'Urban area', 'NA', '1998', 'None', 'None', 'Journey as part of work', 'Cleared junction or waiting/parked at junction exit', 'KIA', 'SPORTAGE SX AUTO', 'Petrol', 'Male', 'None', 'No tow/articulation', 'Did not leave carriageway', '0', 'Going ahead other', '1', 'Car', 'No', 'Front', '2006', datetime.date(2006, 2, 28))
+('2006950000946', '46 - 55', '5', 'Urban area', 'NA', '8268', 'None', 'None', 'Journey as part of work', 'Approaching junction or waiting/parked at junction approach', 'DENNIS', None, 'Heavy oil', 'Male', 'None', 'No tow/articulation', 'Did not leave carriageway', '0', 'Slowing or stopping', '1', 'Bus or coach (17 or more pass seats)', 'No', 'Did not impact', '2006', datetime.date(2006, 2, 3))
+
+NULL counts per column:
+
+Table: accidents_sample
+  Accident_Index: 0
+  1st_Road_Class: 0
+  1st_Road_Number: 0
+  2nd_Road_Class: 0
+  2nd_Road_Number: 0
+  Accident_Severity: 0
+  Carriageway_Hazards: 0
+  Date: 0
+  Day_of_Week: 0
+  Did_Police_Officer_Attend_Scene_of_Accident: 0
+  Junction_Control: 0
+  Junction_Detail: 0
+  Latitude: 0
+  Light_Conditions: 0
+  Local_Authority_(District): 0
+  Local_Authority_(Highway): 0
+  Location_Easting_OSGR: 0
+  Location_Northing_OSGR: 0
+  Longitude: 0
+  LSOA_of_Accident_Location: 4553
+  Number_of_Casualties: 0
+  Number_of_Vehicles: 0
+  Pedestrian_Crossing-Human_Control: 0
+  Pedestrian_Crossing-Physical_Facilities: 0
+  Police_Force: 0
+  Road_Surface_Conditions: 0
+  Road_Type: 0
+  Special_Conditions_at_Site: 0
+  Speed_limit: 0
+  Time: 7
+  Urban_or_Rural_Area: 0
+  Weather_Conditions: 0
+  Year: 0
+  InScotland: 0
+  accident_date: 0
+  rn: 0
+
+Table: vehicles_enriched_sample
+  Accident_Index: 0
+  Age_Band_of_Driver: 0
+  Age_of_Vehicle: 0
+  Driver_Home_Area_Type: 0
+  Driver_IMD_Decile: 0
+  Engine_Capacity_.CC.: 0
+  Hit_Object_in_Carriageway: 0
+  Hit_Object_off_Carriageway: 0
+  Journey_Purpose_of_Driver: 0
+  Junction_Location: 0
+  make: 0
+  model: 5757
+  Propulsion_Code: 0
+  Sex_of_Driver: 0
+  Skidding_and_Overturning: 0
+  Towing_and_Articulation: 0
+  Vehicle_Leaving_Carriageway: 0
+  Vehicle_Location.Restricted_Lane: 0
+  Vehicle_Manoeuvre: 0
+  Vehicle_Reference: 0
+  Vehicle_Type: 0
+  Was_Vehicle_Left_Hand_Drive: 0
+  X1st_Point_of_Impact: 0
+  Year: 0
+  accident_date: 0
+
+Lake files stats:
+ Parquet files: 1830
+ Total size   : 63.21 MB
+
+ Stage C checks finished successfully.

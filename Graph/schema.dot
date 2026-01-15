@@ -1,0 +1,51 @@
+digraph AccidentGraphSchema {
+
+    rankdir=TB;
+    bgcolor="white";
+    fontname="Helvetica";
+
+    node [
+        shape=record,
+        style="rounded,filled",
+        fillcolor="#F7F7F7",
+        color="#555555",
+        fontname="Helvetica"
+    ];
+
+    edge [
+        fontname="Helvetica",
+        color="#555555"
+    ];
+
+    Vehicle [
+        label="{Vehicle|
+        Vehicle_Type|
+        Age_of_Vehicle|
+        Fuel_Type}"
+    ];
+
+    Accident [
+        label="{Accident|
+        Accident_Index (ID)|
+        accident_date|
+        Time|
+        Accident_Severity|
+        Number_of_Vehicles|
+        Number_of_Casualties}"
+    ];
+
+    Location [
+        label="{Location|
+        Speed_limit|
+        Urban_or_Rural_Area|
+        Local_Authority_District}"
+    ];
+
+    Vehicle -> Accident [
+        label="INVOLVED_IN"
+    ];
+
+    Accident -> Location [
+        label="OCCURRED_AT"
+    ];
+}

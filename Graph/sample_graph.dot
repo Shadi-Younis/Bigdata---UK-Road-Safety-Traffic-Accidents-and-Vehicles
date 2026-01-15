@@ -1,0 +1,41 @@
+digraph AccidentMiniExample {
+
+    rankdir=TB;
+    bgcolor="white";
+    fontname="Helvetica";
+
+    node [
+        shape=record,
+        style="rounded,filled",
+        fillcolor="#FFFFFF",
+        color="#555555",
+        fontname="Helvetica"
+    ];
+
+    Vehicle1 [
+        label="{Vehicle|
+        Vehicle_Type = Car|
+        Age_of_Vehicle = 5|
+        Fuel_Type = Petrol}"
+    ];
+
+    Accident1 [
+        label="{Accident|
+        Accident_Index = 200501BS00001|
+        accident_date = 1/4/2005|
+        Time = 17:42|
+        Accident_Severity = Serious|
+        Number_of_Vehicles = 1|
+        Number_of_Casualties = 0}"
+    ];
+
+    Location1 [
+        label="{Location|
+        Speed_limit = 30|
+        Urban_or_Rural_Area = Urban|
+        Local_Authority_District = Kensington and Chelsea}"
+    ];
+
+    Vehicle1 -> Accident1 [label="INVOLVED_IN"];
+    Accident1 -> Location1 [label="OCCURRED_AT"];
+}
